@@ -40,6 +40,9 @@ Por lo tanto, decidimos realizar una modificación y añadir un servomotor en la
 Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programable que permite diseñar y personalizar circuitos digitales de manera flexible. A diferencia de los circuitos integrados tradicionales, las FPGA no tienen una funcionalidad fija, sino que su configuración interna se puede reprogramar para realizar tareas específicas, adaptándose a una amplia variedad de aplicaciones.
 
 Están compuestas por una matriz de bloques lógicos reconfigurables y una red de interconexiones programables, lo que permite implementar desde operaciones simples hasta sistemas digitales complejos, como procesadores, controladores o sistemas de comunicación. Las FPGA son ampliamente utilizadas en sectores como telecomunicaciones, procesamiento de señales, control industrial, defensa, y aplicaciones de inteligencia artificial debido a su capacidad para ofrecer alto rendimiento, paralelismo y personalización.
+
+![image](https://github.com/user-attachments/assets/7cc25df1-5edf-469c-be0b-ebed313dd580)
+
 ### Conexiones
 ## Comportamientos 
 
