@@ -1,4 +1,3 @@
-## Ideas
 Para iniciar, realizamos una lluvia de ideas en la que cada miembro del equipo aportó una propuesta para el proyecto. Posteriormente, desarrollamos distintos prototipos para, finalmente, decidir cuál de los cuatro proyectos llevaríamos a cabo. Las propuestas eran las siguientes:
 ### Maquina Expendedora
 Este proyecto consistía en crear una máquina expendedora en miniatura. Estaría equipada con un joystick para controlar el movimiento de un gancho, el cual fabricaríamos mediante impresión 3D y servomotores.
