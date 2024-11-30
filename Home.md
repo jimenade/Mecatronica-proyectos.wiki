@@ -14,19 +14,38 @@ Welcome to the Mecatronica-proyectos wiki!
 Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino y FPGA:
 #### Sensores:
 Como sensores usamos:
-* Senor IR:
+* Sensor IR: 
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/infrarrojos.jpg)
 * Sensor ultrasonidos:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/ultrasonidos.jpg)
 
 #### Actuadores:
 Como actuadores usamos:
 * Servomotores:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/motor.jpeg)
+
+
+
 * Módulo oled 0.91 pulgadas:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/oled.jpg)
+
 * Altavoz:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/altavoz.jpg)
 
 # Placas:
 Usamos las siguientes:
 * Arduino nano:
-*FPGA Alhambra II:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/arduino.jpg)
+
+* FPGA Alhambra II:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/fpga.jpg)
 
 ### FPGA
 Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programable que permite diseñar y personalizar circuitos digitales de manera flexible. A diferencia de los circuitos integrados tradicionales, las FPGA no tienen una funcionalidad fija, sino que su configuración interna se puede reprogramar para realizar tareas específicas, adaptándose a una amplia variedad de aplicaciones.
