@@ -10,7 +10,24 @@ Welcome to the Mecatronica-proyectos wiki!
 ### Cotas
 
 ## Diseño Hardware
-### Sensores y Actuadores
+### Sensores y Actuadores:
+Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino y FPGA:
+#### Sensores:
+Como sensores usamos:
+* Senor IR:
+* Sensor ultrasonidos:
+
+#### Actuadores:
+Como actuadores usamos:
+* Servomotores:
+* Módulo oled 0.91 pulgadas:
+* Altavoz:
+
+# Placas:
+Usamos las siguientes:
+* Arduino nano:
+*FPGA Alhambra II:
+
 ### FPGA
 Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programable que permite diseñar y personalizar circuitos digitales de manera flexible. A diferencia de los circuitos integrados tradicionales, las FPGA no tienen una funcionalidad fija, sino que su configuración interna se puede reprogramar para realizar tareas específicas, adaptándose a una amplia variedad de aplicaciones.
 
