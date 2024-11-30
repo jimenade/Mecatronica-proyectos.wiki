@@ -8,15 +8,36 @@ Welcome to the Mecatronica-proyectos wiki!
 
 ## Diseño 3D
 ### Cotas
+Las cotas de Eva las hemos dividido por cada una de las partes que tiene el robot, es decir, brazos, cabeza, cuerpo y base.
+
+Todas las cotas están en milímetros(mm).
+
+* Cabeza:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Head_plane.svg)
+
+* Cuerpo:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_1.svg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_2.svg)
+
+* Brazos:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Arm_plane.svg)
+
+* Base:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg)
 
 ## Diseño Hardware
 ### Sensores y Actuadores:
-Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino y FPGA:
+Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino nano y FPGA Alhambra II:
 #### Sensores:
 Como sensores usamos:
 * Sensor IR: 
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/infrarrojos.jpg)
+
 * Sensor ultrasonidos:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/ultrasonidos.jpg)
@@ -35,7 +56,7 @@ Como actuadores usamos:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/altavoz.jpg)
 
-# Placas:
+#### Placas:
 Usamos las siguientes:
 * Arduino nano:
 
