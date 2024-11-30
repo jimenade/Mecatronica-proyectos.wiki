@@ -27,8 +27,6 @@ Como actuadores usamos:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/motor.jpeg)
 
-
-
 * Módulo oled 0.91 pulgadas:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/oled.jpg)
@@ -46,6 +44,17 @@ Usamos las siguientes:
 * FPGA Alhambra II:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/fpga.jpg)
+
+#### Otros componentes:
+* Rueda loca:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/rueda_loca.png)
+
+* Cables M-M, M-H, H-H:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/cables.jpg)
+
+* Fuente de alimentación (por determinar)
 
 ### FPGA
 Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programable que permite diseñar y personalizar circuitos digitales de manera flexible. A diferencia de los circuitos integrados tradicionales, las FPGA no tienen una funcionalidad fija, sino que su configuración interna se puede reprogramar para realizar tareas específicas, adaptándose a una amplia variedad de aplicaciones.
