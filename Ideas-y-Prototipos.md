@@ -18,6 +18,7 @@ Finalmente, decidimos no llevar a cabo este proyecto, ya que las seis patas requ
 Este proyecto consistía en un robot diseñado para tener en el escritorio, que pudiera realizar tareas como las de una secretaria: recordar fechas, saludar por las mañanas, entre otras. Contaría con altavoces, un micrófono, un sensor de ultrasonidos, una pantalla LCD, y servomotores para moverse en su entorno.
 
 Este fue el proyecto que elegimos para la asignatura de Mecatrónica.
+
 ![Screenshot from 2024-11-21 12-41-54](https://github.com/user-attachments/assets/0bcb8090-5b4e-4abf-a34c-d0e8b01992d3)
 
 
