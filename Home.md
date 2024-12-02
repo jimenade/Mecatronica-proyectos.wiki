@@ -1,5 +1,5 @@
-Welcome to the Mecatronica-proyectos wiki!
 # Prototipo
+Esta página de la wiki es para el prototipo final, para ver otras opciones que planteamos con anterioridad, hacer click [aquí](https://github.com/jimenade/Mecatronica-proyectos/wiki/Ideas-y-Prototipos).
 
 ## Diseño 2D:
 ### Diseño Inicial:
