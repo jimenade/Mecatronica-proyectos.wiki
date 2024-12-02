@@ -1,13 +1,18 @@
 Welcome to the Mecatronica-proyectos wiki!
 # Prototipo
 
-## Diseño 2D
-### Diseño Inicial
+## Diseño 2D:
+### Diseño Inicial:
 
-### Diseño 2D final
+### Diseño 2D final:
 
-## Diseño 3D
-### Cotas
+## Diseño 3D:
+### Prototipo:
+Nuestro prototipo 3D, por supuesto pendiente de que cambiemos cosas sería el siguiente:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/dise%C3%B1o_3d.jpg)
+ 
+### Cotas:
 Las cotas de Eva las hemos dividido por cada una de las partes que tiene el robot, es decir, brazos, cabeza, cuerpo y base.
 
 Todas las cotas están en milímetros(mm).
@@ -29,9 +34,10 @@ Todas las cotas están en milímetros(mm).
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg)
 
-## Diseño Hardware
+## Diseño Hardware:
 ### Sensores y Actuadores:
-Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino nano y FPGA Alhambra II:
+Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino nano y FPGA Alhambra II
+
 #### Sensores:
 Como sensores usamos:
 * Sensor IR: 
@@ -77,14 +83,14 @@ Usamos las siguientes:
 
 * Fuente de alimentación (por determinar)
 
-### FPGA
+### FPGA:
 Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programable que permite diseñar y personalizar circuitos digitales de manera flexible. A diferencia de los circuitos integrados tradicionales, las FPGA no tienen una funcionalidad fija, sino que su configuración interna se puede reprogramar para realizar tareas específicas, adaptándose a una amplia variedad de aplicaciones.
 
 Están compuestas por una matriz de bloques lógicos reconfigurables y una red de interconexiones programables, lo que permite implementar desde operaciones simples hasta sistemas digitales complejos, como procesadores, controladores o sistemas de comunicación. Las FPGA son ampliamente utilizadas en sectores como telecomunicaciones, procesamiento de señales, control industrial, defensa, y aplicaciones de inteligencia artificial debido a su capacidad para ofrecer alto rendimiento, paralelismo y personalización.
 
 ![image](https://github.com/user-attachments/assets/7cc25df1-5edf-469c-be0b-ebed313dd580)
 
-### Conexiones
-## Comportamientos 
+### Conexiones:
+## Comportamientos: 
 
 
