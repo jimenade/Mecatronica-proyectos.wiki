@@ -2,6 +2,9 @@
 Esta página de la wiki es para el prototipo final, para ver otras opciones que planteamos con anterioridad, hacer click [aquí](https://github.com/jimenade/Mecatronica-proyectos/wiki/Ideas-y-Prototipos).
 
 ## Diseño 2D:
+
+Para empezar hay que hacer bocetos del proyecto, para saber qué quieres hacer y cómo, así como para saber las partes físicas que tiene el proyecto. Además nos sirve como guía para hacer luego el diseño 3D.
+
 ### Diseño Inicial:
 
 ### Diseño 2D final:
@@ -95,5 +98,8 @@ Están compuestas por una matriz de bloques lógicos reconfigurables y una red d
 
 ### Conexiones:
 ## Comportamientos: 
+
+## Código:
+
 
 
