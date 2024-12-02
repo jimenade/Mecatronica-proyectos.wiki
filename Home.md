@@ -36,7 +36,9 @@ Todas las cotas están en milímetros(mm).
 
 ## Diseño Hardware:
 ### Sensores y Actuadores:
-Para este proyecto usamos distintos sensores y actuadores, además de las placas de Arduino nano y FPGA Alhambra II
+Para este proyecto usamos distintos sensores, actuadores y lo que llamamos otros componentes, además de las placas de Arduino nano y FPGA Alhambra II.
+
+Los enlaces de dónde se puede conseguir cada cosa, así como el número de cada excepto los cables, está en el [README](https://github.com/jimenade/Mecatronica-proyectos/blob/main/README.md)
 
 #### Sensores:
 Como sensores usamos:
