@@ -60,9 +60,9 @@ Como actuadores usamos:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/oled.jpg)
 
-* Altavoz:
+* Zumbador:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/altavoz.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/zumbador.jpeg)
 
 #### Placas:
 Usamos las siguientes:
