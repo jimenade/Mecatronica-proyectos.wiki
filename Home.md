@@ -42,13 +42,11 @@ Los enlaces de dónde se puede conseguir cada cosa, así como el número de cada
 
 #### Sensores:
 Como sensores usamos:
-* Sensor IR: 
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/infrarrojos.jpg)
+* Touchpad:
 
-* Sensor ultrasonidos:
+![]()
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/ultrasonidos.jpg)
 
 #### Actuadores:
 Como actuadores usamos:
@@ -75,9 +73,6 @@ Usamos las siguientes:
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/fpga.jpg)
 
 #### Otros componentes:
-* Rueda loca:
-
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/rueda_loca.png)
 
 * Cables M-M, M-H, H-H:
 
