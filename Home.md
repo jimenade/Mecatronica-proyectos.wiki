@@ -85,7 +85,7 @@ Usamos las siguientes:
 
 * Fuente de alimentación (por determinar)
 
-#### Montaje electrónico:
+### Montaje electrónico:
 
 Nosotros usamos la FPGA junto con la placa Arduino nano y eso lo conectamos a los componentes de la siguiente forma:
  
