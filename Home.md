@@ -40,17 +40,16 @@ Para este proyecto usamos distintos sensores, actuadores y lo que llamamos otros
 
 Los enlaces de dónde se puede conseguir cada cosa, así como el número de cada excepto los cables, está en el [README](https://github.com/jimenade/Mecatronica-proyectos/blob/main/README.md)
 
-#### Sensores:
-Como sensores usamos:
+#### Sensor:
+Como sensor usamos:
 
 * Touchpad:
 
-![]()
-
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/touchpad.jpeg)
 
 #### Actuadores:
 Como actuadores usamos:
-* Servomotores:
+* Miniservo:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/motor.jpeg)
 
