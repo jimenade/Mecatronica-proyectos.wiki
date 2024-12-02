@@ -38,17 +38,10 @@ Todas las cotas están en milímetros(mm).
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg)
 
 ## Diseño Hardware:
-### Sensores y Actuadores:
+### Componentes electrónicos:
 Para este proyecto usamos distintos sensores, actuadores y lo que llamamos otros componentes, además de las placas de Arduino nano y FPGA Alhambra II.
 
 Los enlaces de dónde se puede conseguir cada cosa, así como el número de cada excepto los cables, está en el [README](https://github.com/jimenade/Mecatronica-proyectos/blob/main/README.md)
-
-#### Sensor:
-Como sensor usamos:
-
-* Touchpad:
-
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/touchpad.jpeg)
 
 #### Actuadores:
 Como actuadores usamos:
