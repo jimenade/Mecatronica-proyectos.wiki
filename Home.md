@@ -13,7 +13,7 @@ Para empezar hay que hacer bocetos del proyecto, para saber qué quieres hacer y
 ### Prototipo:
 Nuestro prototipo 3D, por supuesto pendiente de que cambiemos cosas sería el siguiente:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/dise%C3%B1o_3d.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/dise%C3%B1o_3d.jpg)
  
 ### Cotas:
 Las cotas de Eva las hemos dividido por cada una de las partes que tiene el robot, es decir, brazos, cabeza, cuerpo y base.
@@ -47,31 +47,31 @@ Los enlaces de dónde se puede conseguir cada cosa, así como el número de cada
 Como actuadores usamos:
 * Miniservo:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/motor.jpeg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/motor.jpeg)
 
 * Módulo oled 0.91 pulgadas:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/oled.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/oled.jpg)
 
 * Zumbador:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/zumbador.jpeg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/zumbador.jpeg)
 
 #### Placas:
 Usamos las siguientes:
 * Arduino nano:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/arduino.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/arduino.jpg)
 
 * FPGA Alhambra II:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/fpga.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/fpga.jpg)
 
 #### Otros componentes:
 
 * Cables M-M, M-H, H-H:
 
-![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/cables.jpg)
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/cables.jpg)
 
 * Fuente de alimentación (por determinar)
 
@@ -87,10 +87,13 @@ Una FPGA (Field-Programmable Gate Array) es un dispositivo de hardware programab
 
 Están compuestas por una matriz de bloques lógicos reconfigurables y una red de interconexiones programables, lo que permite implementar desde operaciones simples hasta sistemas digitales complejos, como procesadores, controladores o sistemas de comunicación. Las FPGA son ampliamente utilizadas en sectores como telecomunicaciones, procesamiento de señales, control industrial, defensa, y aplicaciones de inteligencia artificial debido a su capacidad para ofrecer alto rendimiento, paralelismo y personalización.
 
-![image](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Imagenes/fpga.jpg)
+![image](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/fpga.jpg)
 
 ### Conexiones:
 ## Comportamientos: 
+### Movimiento cabeza:
+Movemos la cabeza con el miniservo
+![gif](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/mov_cabeza.mp4)
 
 ## Código:
 
