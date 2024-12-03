@@ -93,7 +93,8 @@ Están compuestas por una matriz de bloques lógicos reconfigurables y una red d
 ## Comportamientos: 
 ### Movimiento cabeza:
 Movemos la cabeza con el miniservo
-![gif](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/mov_cabeza.mp4)
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/mov_cabeza.gif)
 
 ## Código:
 
