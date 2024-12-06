@@ -92,15 +92,22 @@ Están compuestas por una matriz de bloques lógicos reconfigurables y una red d
 ### Conexiones:
 
 ## Software:
-El único software que usamos en nuestro proyecto es mostrar las imágenes con el oled 0.91" mediante la Arduino nano, para ello debemos escoger las imágenes en png que nos gusten y cambiar las dimensiones de la imagena una que se ajusta al nº de pixeles que tiene nuestro oled,, en nuestro caso 128x32 px.
-Una vez que tenemos esa imagen, pasamos la imagena código cpp ya que arduino es un pseudocodigo basado en C++, nosotros lo hemos hecho con esta [página](https://javl.github.io/image2cpp/).
+El único software que usamos en nuestro proyecto es mostrar las imágenes con el oled 0.91" mediante la Arduino nano, para ello debemos escoger las imágenes en png que nos gusten y cambiar las dimensiones de la imagen a una que se ajusta al nº de pixeles que tiene nuestro display, en nuestro caso 128x32 px.
+Nosotros hemos escogido las imágenes de esta [página](https://freeiconshop.com/).
+Una vez que tenemos esa imagen, pasamos la imagen a código cpp, ya que Arduino es un pseudocodigo basado en C++, nosotros lo hemos hecho con esta [página](https://javl.github.io/image2cpp/).
 
-Una vez hemos pasado la imagen a cpp, solo queda obtener las librerias
+Una vez hemos pasado la imagen a cpp, solo queda obtener las librerías y unificarlo todo en el mismo código
 ``` cpp
 Adafruit_GFX.h
 Adafruit_SSD1306.h
 ```
-copiar la imagen en nuestro programa .ino, aquí por ejemplo mostramos el corazón que es solo el borde:
+
+La librería [_Adafruit_GFX.h_](https://github.com/adafruit/Adafruit-GFX-Library) es para las primitivas gráficas más comunes, como por ejemplo puntos, líneas o círculos.
+
+La librería [_Adafruit_SSD1306.h_](https://github.com/adafruit/Adafruit_SSD1306) es para los drivers de nuestro display.
+
+
+Una vez tenemos las librerías importadas nos queda copiar la imagen en nuestro programa .ino, aquí por ejemplo mostramos el corazón que es solo el borde:
 ```cpp
 
 const unsigned char line_heart [] PROGMEM = {
@@ -144,6 +151,8 @@ display.display(); //Muestra la imagen
 delay(2000); //Se muestre la imagen solo 2 segundos
 
 ```
+
+
 
 El código completo está [aquí](https://github.com/jimenade/Mecatronica-proyectos/tree/main/code/Arduino/oled)
 ## Comportamientos: 
