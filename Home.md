@@ -152,7 +152,7 @@ delay(2000); //Se muestre la imagen solo 2 segundos
 
 ```
 
-
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/display.gif)
 
 El código completo está [aquí](https://github.com/jimenade/Mecatronica-proyectos/tree/main/code/Arduino/oled)
 ## Comportamientos: 
