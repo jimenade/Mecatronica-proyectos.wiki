@@ -29,6 +29,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
 <div align="center">
   <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/oled.jpg" width=200>
 </div>
+
 ---
 
 ### 🎵 Zumbador
