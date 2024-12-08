@@ -2,10 +2,10 @@
 
 ## Conexiones ⚡
 
-Las conexiones del proyecto integran todos los componentes electrónicos con el Arduino Nano y la FPGA para asegurar el correcto funcionamiento de Eva. A continuación, se detalla cómo se conectan los componentes principales:
+Las conexiones del proyecto integran todos los componentes electrónicos con el Arduino Uno y la FPGA para asegurar el correcto funcionamiento de Eva. A continuación, se detalla cómo se conectan los componentes principales:
 
 1. **Miniservo:**
-   - Conectado a un pin PWM del Arduino Nano.
+   - Conectado a un pin PWM del Arduino Uno.
    - Alimentación directa desde la fuente de alimentación.
 
 2. **Módulo OLED:**
@@ -16,13 +16,13 @@ Las conexiones del proyecto integran todos los componentes electrónicos con el 
    - Configurado para emitir tonos a través de la función `tone()`.
 
 4. **Fuente de alimentación:**
-   - Proporciona energía tanto al Arduino Nano como a los componentes conectados.
+   - Proporciona energía tanto al Arduino Uno como a los componentes conectados.
 
 ---
 
 ## Software 💻
 
-El software desarrollado tiene como objetivo controlar el módulo OLED para mostrar imágenes y animaciones. Se utiliza el Arduino Nano como unidad de control principal.
+El software desarrollado tiene como objetivo controlar el módulo OLED para mostrar imágenes y animaciones. Se utiliza el Arduino Uno como unidad de control principal.
 
 ### Requisitos iniciales 🛠️
 - **Imágenes en formato PNG:**
