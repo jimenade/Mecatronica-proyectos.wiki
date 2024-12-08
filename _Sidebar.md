@@ -1,6 +1,6 @@
 
 ✨ **Introducción**
-- [Home](HomeV2)
+- [Home](Home)
 
 🔍 **Insights**
 - [Cotas](Cotas)
@@ -11,5 +11,5 @@
 - [Software](Software)
 
 🛠️ **Para Desarrolladores**
-- [InitialHome](Home)
+- [InitialHome](HomeV2)
 
