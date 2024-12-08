@@ -18,8 +18,6 @@ Las conexiones del proyecto integran todos los componentes electrónicos con el 
 4. **Fuente de alimentación:**
    - Proporciona energía tanto al Arduino Nano como a los componentes conectados.
 
-> **Nota:** Para una visualización más detallada, se recomienda incluir un esquema eléctrico completo.
-
 ---
 
 ## Software 💻
