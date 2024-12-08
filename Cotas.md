@@ -15,17 +15,34 @@ Las cotas son indispensables para:
 
 A continuación, se presentan las cotas generadas desde FreeCAD para cada una de las piezas del prototipo:
 
-### 📌 Cotas de la Cabeza
-*(Incluir aquí las cotas extraídas de FreeCAD para la cabeza)*
 
-### 📌 Cotas del Cuerpo
-*(Incluir aquí las cotas extraídas de FreeCAD para el cuerpo)*
+### Cabeza
 
-### 📌 Cotas de los Brazos
-*(Incluir aquí las cotas extraídas de FreeCAD para los brazos)*
+<div align="center">
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Head_plane.svg" alt="Eva" width=900>
+</div>
 
-### 📌 Cotas de la Base
-*(Incluir aquí las cotas extraídas de FreeCAD para la base)*
+### Cuerpo
+
+<div align="center">
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_1.svg" alt="Eva" width=900>
+</div>
+
+<div align="center">
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_2.svg" alt="Eva" width=900>
+</div>
+
+### Brazos
+
+<div align="center">
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Arm_plane.svg" alt="Eva" width=900>
+</div>
+
+### Base
+
+<div align="center">
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg" alt="Eva" width=900>
+</div>
 
 ## Cómo interpretar las cotas 🛠️
 
