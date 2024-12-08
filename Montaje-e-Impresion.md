@@ -25,13 +25,13 @@ Asegúrate de verificar las dimensiones antes de la impresión para garantizar u
 - **Base y aros conectores:** La base se conecta al cuerpo mediante dos aros impresos que sirven como conectores.
 - **Colocar la FPGA:** La FPGA encaja perfectamente dentro de la base.
 - **Gestión de cables:** La base incluye dos huecos para pasar los cables y permitir la conexión de la FPGA desde el exterior.
-- **Problemas:** La base original estaba diseñada para albergar la FPGA y la Arduino Nano, pero necesitamos utilizar Arduino Uno, por lo tanto necesitabamos una base mayor y para poder acceder a las dos placas necesitamos poner Velcro
+- **Problemas:** La base original estaba diseñada para albergar la FPGA y la Arduino Uno, pero necesitamos utilizar Arduino Uno, por lo tanto necesitabamos una base mayor y para poder acceder a las dos placas necesitamos poner Velcro
 
 ---
 
-### 3. **Instalación del Arduino Nano y el servo**
+### 3. **Instalación del Arduino Uno y el servo**
 
-- **Arduino Nano:** Coloca la placa dentro del cuerpo, asegurando que quede fija y accesible para las conexiones.
+- **Arduino Uno:** Coloca la placa dentro del cuerpo, asegurando que quede fija y accesible para las conexiones.
 - **Servo:** Conecta el servo al cuello utilizando una pieza bridge diseñada específicamente para este propósito. Esta pieza asegura una conexión estable y funcional.
 
 ---
