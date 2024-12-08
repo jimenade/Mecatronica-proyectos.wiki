@@ -1,5 +1,3 @@
-# RayTracing 🌟
-
 ## Introducción al RayTracing
 
 El **RayTracing** es una técnica de renderizado que simula cómo la luz interactúa con los objetos para generar imágenes realistas. Utilizando algoritmos avanzados, el sistema calcula reflejos, refracciones y sombras, lo que permite obtener un nivel de detalle y calidad visual impresionante.
