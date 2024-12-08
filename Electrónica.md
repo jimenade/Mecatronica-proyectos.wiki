@@ -55,7 +55,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
   - Configuración de pines digitales y analógicos.
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/arduino.jpg" width=200>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/arduino.png" width=200>
 </div>
 
 ---
