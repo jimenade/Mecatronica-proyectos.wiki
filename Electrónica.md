@@ -11,7 +11,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
   El miniservo controla el movimiento de la cabeza de Eva, permitiéndole girar o inclinarse. Esto añade un aspecto dinámico y realista al prototipo.
 - **Conocimiento necesario:**
   - Cómo controlar un servo con PWM (modulación por ancho de pulso).
-  - Configuración de los pines del Arduino Nano para enviar señales al servo.
+  - Configuración de los pines del Arduino Uno para enviar señales al servo.
 
 <div align="center">
   <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/motor.jpeg" width=200>
@@ -47,7 +47,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
 
 ## Placas Principales
 
-### ⚡ Arduino Nano
+### ⚡ Arduino Uno
 - **¿Por qué es necesario?**
   Es el cerebro principal que gestiona los componentes electrónicos y ejecuta el código necesario para las funciones del prototipo.
 - **Conocimiento necesario:**
@@ -62,7 +62,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
 
 ### 🧠 FPGA Alhambra II
 - **¿Por qué es necesario?**
-  Complementa el Arduino Nano en tareas que requieren mayor procesamiento o paralelismo, como la gestión de señales complejas.
+  Complementa el Arduino Uno en tareas que requieren mayor procesamiento o paralelismo, como la gestión de señales complejas.
 - **Conocimiento necesario:**
   - Lenguajes de descripción de hardware como VHDL o Verilog.
   - Configuración y programación de bloques lógicos en la FPGA.
@@ -94,7 +94,7 @@ En esta sección explicaremos las piezas principales utilizadas en el proyecto, 
 
 ## Montaje Electrónico
 
-Usamos la FPGA junto con el Arduino Nano para conectar y controlar todos los componentes mencionados. El montaje se realiza siguiendo un esquema claro que asegura un funcionamiento estable y seguro.
+Usamos la FPGA junto con el Arduino Uno para conectar y controlar todos los componentes mencionados. El montaje se realiza siguiendo un esquema claro que asegura un funcionamiento estable y seguro.
 
 ---
 
