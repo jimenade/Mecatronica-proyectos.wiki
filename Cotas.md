@@ -19,29 +19,29 @@ A continuación, se presentan las cotas generadas desde FreeCAD para cada una de
 ### Cabeza
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Head_plane.svg" alt="Eva" width=900>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Head_plane.svg" alt="Eva" width=600>
 </div>
 
 ### Cuerpo
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_1.svg" alt="Eva" width=900>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_1.svg" alt="Eva" width=600>
 </div>
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_2.svg" alt="Eva" width=900>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Body_plane_2.svg" alt="Eva" width=600>
 </div>
 
 ### Brazos
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Arm_plane.svg" alt="Eva" width=900>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/Arm_plane.svg" alt="Eva" width=600>
 </div>
 
 ### Base
 
 <div align="center">
-  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg" alt="Eva" width=900>
+  <img src="https://github.com/jimenade/Mecatronica-proyectos/blob/main/planes/base_plane.svg" alt="Eva" width=600>
 </div>
 
 ## Cómo interpretar las cotas 🛠️
