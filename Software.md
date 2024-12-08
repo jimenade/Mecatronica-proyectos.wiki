@@ -67,6 +67,10 @@ A continuación, se muestra una animación generada con este sistema:
 
 ![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/display.gif)
 
+Y el movimiento conseguido con el servo:
+
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/mov_cabeza.gif)
+
 El código completo para este ejemplo se encuentra [aquí](https://github.com/jimenade/Mecatronica-proyectos/tree/main/code/Arduino/oled).
 
 ---
