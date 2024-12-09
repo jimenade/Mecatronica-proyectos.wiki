@@ -5,14 +5,14 @@
 Las conexiones del proyecto integran todos los componentes electrónicos con el Arduino Uno y la FPGA para asegurar el correcto funcionamiento de Eva. A continuación, se detalla cómo se conectan los componentes principales:
 
 1. **Miniservo:**
-   - Conectado a un pin PWM del Arduino Uno.
+   - Conectado a un pin de la Alhambra II.
    - Alimentación directa desde la fuente de alimentación.
 
 2. **Módulo OLED:**
    - Conectado a los pines SDA y SCL del Arduino para la comunicación I2C.
 
 3. **Zumbador:**
-   - Conectado a un pin digital del Arduino.
+   - Conectado a un pin digital de la Alhambra II.
    - Configurado para emitir tonos a través de la función `tone()`.
 
 4. **Fuente de alimentación:**
