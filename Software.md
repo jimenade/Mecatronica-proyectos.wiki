@@ -18,6 +18,7 @@ Las conexiones del proyecto integran todos los componentes electrónicos con el 
 4. **Fuente de alimentación:**
    - Proporciona energía tanto al Arduino Uno como a los componentes conectados.
 
+![](https://github.com/jimenade/Mecatronica-proyectos/blob/main/Media/esquema_montaje_bb.png)
 ---
 
 ## Software 💻
